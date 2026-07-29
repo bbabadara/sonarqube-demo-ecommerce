@@ -44,15 +44,29 @@ Application e-commerce Spring Boot contenant volontairement :
 git clone <url>
 cd demo-ecommerce
 
+# Configuration des secrets
+cp .env.example .env
+# Editez .env pour ajouter vos valeurs
+
 # Compiler
-mvn clean install
+mvn clean install 
+    ou
+mvn clean install -DskipTests (pour ignorer les test s'il pose probleme)
+
 
 # Lancer
 mvn spring-boot:run
 
-# Scanner avec SonarQube
-mvn sonar:sonar -Dsonar.token=sqp_xxxxxxxxxxxx
+# Scanner avec SonarQube (utiliser le token depuis .env)
+# Exemple:
+mvn sonar:sonar -Dsonar.token=$SONAR_TOKEN
 ```
+
+## Documentation API
+
+L'API est documentée avec Swagger/OpenAPI.
+Une fois l'application lancée, accédez à la documentation sur : 
+`http://localhost:8080/swagger-ui.html`
 
 ## Structure
 

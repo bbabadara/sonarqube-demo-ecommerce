@@ -30,3 +30,10 @@ build/
 
 ### VS Code ###
 .vscode/
+# ev
+
+.env
+**.class
+
+src/target
+*.class

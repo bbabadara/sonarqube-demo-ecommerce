@@ -1,0 +1,6 @@
+projectKey=demo-ecommerce
+serverUrl=http://localhost:9000
+serverVersion=10.4.1.88267
+dashboardUrl=http://localhost:9000/dashboard?id=demo-ecommerce
+ceTaskId=45a0539f-e7e0-48c9-aae8-ca59fee4d176
+ceTaskUrl=http://localhost:9000/api/ce/task?id=45a0539f-e7e0-48c9-aae8-ca59fee4d176
