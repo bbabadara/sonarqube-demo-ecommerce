@@ -86,7 +86,7 @@ src/main/java/com/shop/
 
 ## Scénarios de démo
 
-### Scénario 1 : Scan initial (v1-mauvais-code)
+### Scénario 1 : Scan initial (branche main v1-mauvais-code)
 1. Scannez le projet avec SonarQube
 2. Observez le Quality Gate en échec
 3. Explorez les bugs, vulnérabilités, code smells
