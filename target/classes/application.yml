@@ -15,6 +15,7 @@ spring:
 
   jpa:
     database-platform: org.hibernate.dialect.H2Dialect
+    defer-datasource-initialization: true
     hibernate:
       ddl-auto: create-drop
     show-sql: true
@@ -26,6 +27,13 @@ spring:
 
 server:
   port: 8086
+
+# Documentation API (Swagger / OpenAPI)
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
 
 # Logging
 logging:
